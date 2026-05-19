@@ -1,5 +1,5 @@
 #include <iostream>
-#include "SensorHub.h"
+#include "../include/SensorHub.h"
 
 int main() {
     SensorHub hub;

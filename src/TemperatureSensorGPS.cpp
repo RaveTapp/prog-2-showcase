@@ -1,4 +1,4 @@
-#include "TemperatureSensorGPS.h"
+#include "../include/TemperatureSensorGPS.h"
 
 float TemperatureSensorGPS::getLatitude() const {
     return latitude;

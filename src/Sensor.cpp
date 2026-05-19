@@ -1,4 +1,4 @@
-#include "Sensor.h"
+#include "../include/Sensor.h"
 
 int Sensor::getId() const {
     return id;

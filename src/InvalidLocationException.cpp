@@ -1,4 +1,4 @@
-#include "InvalidLocationException.h"
+#include "../include/InvalidLocationException.h"
 
 unsigned int InvalidLocationException::counter = 0;
 

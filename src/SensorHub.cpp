@@ -1,4 +1,4 @@
-#include "SensorHub.h"
+#include "../include/SensorHub.h"
 #include <fstream>
 #include <iostream>
 #include <sstream>
